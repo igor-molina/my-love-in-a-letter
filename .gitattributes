@@ -1,0 +1,11 @@
+# Finais de linha iguais em qualquer computador (recomendado pelo Godot)
+* text=auto eol=lf
+
+# Arquivos binários: o git não tenta mesclar
+*.png binary
+*.jpg binary
+*.ogg binary
+*.wav binary
+*.glb binary
+*.vrm binary
+*.res binary

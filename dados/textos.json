@@ -1,0 +1,50 @@
+{
+	"titulo": "Carta para a Princesa",
+	"subtitulo": "Uma história de amor no reino de {reino}",
+	"comecar": "Pressione  E  (ou  A  no controle)  para começar",
+
+	"objetivo_inicio": "Converse com a moça do véu perto do poço.",
+	"objetivo_carta": "Entre no palácio e leve a carta até {princesa}, trancada na torre.",
+	"objetivo_palacio": "Você está dentro do palácio. Suba até o quarto da torre, no andar de cima.",
+	"dica_barricadas": "Por ordem do rei, as subidas principais foram fechadas e o portão do castelo está trancado. Procure outro caminho.",
+	"objetivo_final": "Entregue a carta a {princesa}.",
+
+	"dica_controles": "WASD / analógico: andar   •   Espaço / X: pular   •   Mouse / analógico direito: câmera   •   E / A: interagir",
+	"dica_furtividade": "Agache com C (ou B) para fazer menos barulho. Agachado dentro de um arbusto, você fica invisível.",
+	"dica_noite": "À noite os guardas enxergam menos... mas cuidado com a luz dos lampiões.",
+
+	"prompt_falar": "[E]  Falar com {alvo}",
+	"prompt_entregar": "[E]  Entregar a carta",
+
+	"estado_agachado": "Agachado",
+	"estado_escondido": "Escondido",
+	"ponto_controle": "Ponto de controle",
+
+	"capturado": [
+		"\"Ei! Você não pode subir aqui!\"",
+		"\"Gente da {vila} não passa deste ponto!\"",
+		"\"Peguei você, rapazinho!\"",
+		"\"De volta pra baixo, e sem gracinhas!\"",
+		"\"O castelo não é lugar pra você!\""
+	],
+
+	"pausa": "Pausado",
+	"continuar": "Continuar",
+	"recomecar": "Recomeçar",
+	"sair": "Sair do jogo",
+
+	"carta_titulo": "A carta",
+	"carta_continuar": "Pressione  E  para continuar",
+	"fim": "Fim",
+	"fim_unica": "Esta foi uma das {n} cartas que poderiam ter sido escritas.\nA sua foi só sua.",
+	"fim_marcas": "O que escreveu a sua carta:",
+	"fim_capturas": "Capturado {capturas} vez(es) pelo caminho.",
+	"fim_recomecar": "Pressione  E  para jogar de novo",
+
+	"periodo_madrugada": "Madrugada",
+	"periodo_amanhecer": "Amanhecer",
+	"periodo_manha": "Manhã",
+	"periodo_tarde": "Tarde",
+	"periodo_entardecer": "Entardecer",
+	"periodo_noite": "Noite"
+}

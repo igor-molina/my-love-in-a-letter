@@ -1,0 +1,41 @@
+{
+	"nomes": {
+		"protagonista": "Zaion",
+		"rei": "Rei Abir",
+		"princesa": "Aurora",
+		"reino": "Valen",
+		"vila": "Vila Baixa"
+	},
+
+	"tempo": {
+		"hora_inicial": 17.2,
+		"hora_apos_abertura": 20.5,
+		"minutos_reais_por_dia": 20
+	},
+
+	"jogador": {
+		"velocidade_andando": 4.2,
+		"velocidade_correndo": 6.8,
+		"velocidade_agachado": 2.2,
+		"altura_pulo": 1.1,
+		"barulho_do_pulo": 6.0
+	},
+
+	"guardas": {
+		"alcance_visao_dia": 13.0,
+		"alcance_visao_noite": 6.5,
+		"angulo_visao": 80.0,
+		"segundos_para_detectar": 1.1,
+		"velocidade_patrulha": 2.0,
+		"velocidade_perseguicao": 5.4,
+		"distancia_para_ouvir": 2.2,
+		"desistem_depois_de_segundos": 3.5
+	},
+
+	"camera": {
+		"distancia": 8.0,
+		"sensibilidade_mouse": 0.18,
+		"sensibilidade_controle": 2.6,
+		"efeito_maquete": 0.045
+	}
+}

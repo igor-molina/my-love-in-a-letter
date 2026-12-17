@@ -1,0 +1,192 @@
+{
+	"_leia_me": "Cada seção sorteia UM parágrafo. 'tons' diz com quais jeitos de falar ele combina (poetico, timido, ousado, sincero); lista vazia = combina com todos. 'requer' = lista de memórias/condições que precisam ser verdade (aí o parágrafo tem prioridade); 'evita' = o contrário. Seções com \"tipo\": \"fragmentos\" juntam até 'maximo' frases num parágrafo só. 'marca' aparece na tela final, explicando por que a carta ficou assim. Veja docs/COMO_CRIAR.md.",
+	"secoes": [
+		{
+			"id": "abertura",
+			"variantes": [
+				{ "tons": [], "texto": "Querida {princesa}," },
+				{ "tons": [], "texto": "Para a minha melhor amiga, que há meses não sai da minha cabeça," },
+				{ "tons": ["poetico"], "texto": "À dona das estrelas que caíram sobre a {vila}," },
+				{ "tons": ["poetico"], "texto": "Para {princesa}, que fez o entardecer parar no meio da praça," },
+				{ "tons": ["timido"], "texto": "{princesa}... (rasguei três começos antes deste)," },
+				{ "tons": ["timido"], "texto": "Oi. Quer dizer... Prezada {princesa}," },
+				{ "tons": ["ousado"], "texto": "{princesa}, assim mesmo, sem \"Vossa Alteza\", porque foi assim que você sorriu para mim:" },
+				{ "tons": ["sincero"], "texto": "Para {princesa}, a moça do pão, que fazia perguntas que ninguém lá de cima costuma fazer:" },
+				{ "tons": [], "requer": ["memoria:moca_do_pao"], "marca": "Ele lembrou de quando o Pedrinho a chamou de \"moça do pão\".", "texto": "Para a moça do pão (o Pedrinho insiste que esse é o seu nome verdadeiro)," },
+				{ "tons": [], "requer": ["memoria:janela"], "marca": "Ele cumpriu a brincadeira de subir até a janela dela.", "texto": "{princesa}, eu disse que subiria até a sua janela. Cá estou:" },
+				{ "tons": [], "requer": ["memoria:so_voce"], "texto": "Para {princesa}, que nunca foi uma coroa andando," }
+			]
+		},
+		{
+			"id": "lembranca",
+			"variantes": [
+				{ "tons": [], "texto": "Lembra da primeira tarde no poço? Você dividiu o pão comigo e com o Pedrinho, e eu passei a noite inteira pensando que nunca ninguém lá de cima tinha sentado do nosso lado." },
+				{ "tons": [], "texto": "Naquela última tarde eu comecei a dizer uma coisa e não terminei. As trombetas chegaram antes. Esta carta é o resto da frase." },
+				{ "tons": ["poetico"], "texto": "Desde que você começou a descer até a nossa praça, o poço da {vila} parece mais fundo e o céu, mais perto. Eu juro que vejo o sol demorar um pouco mais para se pôr, só para continuar olhando você." },
+				{ "tons": ["timido"], "texto": "Faz meses que eu ensaio o que dizer, e toda vez que você chega eu esqueço metade das palavras. Mas lembro de cada uma das suas. Repito todas em silêncio, o caminho inteiro até em casa." },
+				{ "tons": ["ousado"], "texto": "Seu pai disse que eu nunca mais veria você. Pois saiba que, naquela mesma noite, eu decidi que ia subir até a sua torre, nem que fosse a última coisa que eu fizesse." },
+				{ "tons": ["sincero"], "texto": "Você sempre reparou nas lamparinas, e eu sempre reparei em você reparando. Pouca gente lá do alto olha de verdade para as coisas daqui. Você olha." },
+				{ "tons": ["sincero", "timido"], "texto": "Com você sempre foi fácil conversar, desde o primeiro dia, como se a gente já se conhecesse de outra vida, de um reino sem muralhas." },
+				{ "tons": [], "requer": ["memoria:entre_outras_coisas"], "marca": "O \"entre outras coisas\" que ficou sem resposta no poço.", "texto": "Você me perguntou o que eu queria dizer quando falei \"entre outras coisas\". Demorei uma torre inteira para responder, mas aqui vai." },
+				{ "tons": [], "requer": ["memoria:nunca_princesa"], "texto": "Você disse que eu era o único que não te olhava como uma coroa andando. É verdade. Eu nem lembro da coroa. Lembro do jeito que você ri com a boca cheia de pão." },
+				{ "tons": [], "requer": ["memoria:entardecer"], "marca": "A frase do entardecer, dita na beira do poço.", "texto": "Eu te disse que te olhava como quem olha o entardecer. Errei: o entardecer acaba. Você não." }
+			]
+		},
+		{
+			"id": "a_tarde",
+			"tipo": "fragmentos",
+			"maximo": 2,
+			"_leia_me": "Fragmentos que lembram o que foi dito no poço. Entram até 2, sem repetir o mesmo 'grupo'.",
+			"inicio": "Daquela última tarde eu guardei tudo. ",
+			"variantes": [
+				{ "tons": [], "requer": ["memoria:pao_no_bolso"], "evita": ["memoria:pao_para_jonas"], "grupo": "pao", "marca": "A metade do pão que ele guardou no bolso, sem comer.", "texto": "A metade do pão que você me deu ainda está no meu bolso. Amassada, dura, e eu não tenho coragem de comer." },
+				{ "tons": [], "requer": ["memoria:pao_poema"], "grupo": "pao", "marca": "O pão que virou poema.", "texto": "Você disse que eu fazia um pão parecer poema. Então este papel inteiro é pão: pode dividir com quem quiser." },
+				{ "tons": [], "requer": ["memoria:pao_dona_ana"], "grupo": "pao", "texto": "Ainda estou te devendo o pão da Dona Ana. Prometo que é melhor que o do palácio." },
+				{ "tons": [], "requer": ["memoria:uma_hora_antes"], "grupo": "chegada", "texto": "Cheguei uma hora antes, como sempre. Você riu e disse que também viria antes, se pudesse." },
+				{ "tons": [], "requer": ["memoria:principe_poema"], "grupo": "principe", "marca": "A resposta ao príncipe de Montclaro.", "texto": "Nenhum príncipe de Montclaro atravessa um reino por você como eu atravessei a muralha." },
+				{ "tons": [], "requer": ["memoria:medo_de_perder"], "grupo": "principe", "marca": "O medo de perdê-la para o príncipe.", "texto": "Quando você falou do príncipe, eu fiquei pálido. Você notou. Eu notei você notando." },
+				{ "tons": [], "requer": ["memoria:ciume"], "grupo": "principe", "marca": "Um ciúme bem-humorado do príncipe.", "texto": "Sobre o príncipe de Montclaro: continuo apostando que ele não sabe achar a cozinha." },
+				{ "tons": [], "requer": ["memoria:pergunta_o_que_quer"], "grupo": "principe", "marca": "Ele perguntou o que ela queria. Ninguém pergunta.", "texto": "Você disse que queria escolher pelo menos uma coisa na vida. Esta carta é só uma pergunta, e a escolha é toda sua." },
+				{ "tons": [], "requer": ["memoria:concha_lua"], "grupo": "dia", "texto": "A concha que parece lua continua com você? A minha lua de verdade está trancada numa torre." },
+				{ "tons": [], "requer": ["memoria:ensaio"], "grupo": "dia", "marca": "A frase ensaiada que ficou para \"mais tarde\".", "texto": "Eu disse que tinha ensaiado uma coisa para te contar \"mais tarde\". Mais tarde é agora." },
+				{ "tons": [], "requer": ["memoria:assobio"], "grupo": "dia", "texto": "O Pedrinho continua assobiando desafinado. Toda vez que ele assobia, eu lembro de você rindo." },
+				{ "tons": [], "requer": ["memoria:estrelas_cartas"], "grupo": "estrela", "marca": "As estrelas que são cartas nunca entregues.", "texto": "Sua mãe dizia que as estrelas são cartas nunca entregues. Esta não vai virar estrela." },
+				{ "tons": [], "requer": ["memoria:olhou_ela"], "grupo": "estrela", "marca": "Ele olhou para ela em vez da estrela.", "texto": "Naquela hora você me mostrou a primeira estrela e eu não olhei. Desculpa. Eu estava olhando uma coisa mais bonita." },
+				{ "tons": [], "requer": ["memoria:promessa_carta"], "grupo": "estrela", "marca": "A promessa de entregar a carta pessoalmente.", "texto": "Eu prometi que entregaria a minha carta pessoalmente. Aqui está ela, e aqui estou eu." },
+				{ "tons": [], "requer": ["memoria:mae"], "grupo": "estrela", "marca": "A lembrança da mãe dela.", "texto": "Você disse que sua mãe também descia até a {vila}, escondida. Acho que ela ia entender esta carta melhor do que ninguém." },
+				{ "tons": [], "requer": ["memoria:nunca_princesa"], "grupo": "coroa", "texto": "Você ficou vermelha quando eu disse que nunca te vi como princesa. Fica de novo, que eu gosto." }
+			]
+		},
+		{
+			"id": "sentimento",
+			"variantes": [
+				{ "tons": [], "texto": "Desde então, tudo o que é bonito me lembra você: o pão quente, o primeiro lampião aceso, o silêncio antes da chuva." },
+				{ "tons": ["poetico"], "texto": "Se eu fosse pintor, gastaria todas as tintas do reino tentando acertar a cor do céu nas nossas tardes no poço, e mesmo assim erraria por pouco. Porque a cor era você." },
+				{ "tons": ["poetico", "timido"], "texto": "Meu coração anda batendo como tambor de festa, mas sem festa nenhuma. Só porque você existe." },
+				{ "tons": ["timido"], "texto": "Eu nunca tinha escrito uma carta. Rasguei onze. Esta é a décima segunda, e mesmo ela treme um pouco nas minhas mãos." },
+				{ "tons": ["ousado"], "texto": "Eu me apaixonei por você. Pronto, escrevi. E não vou rasgar." },
+				{ "tons": ["ousado"], "texto": "Já ouvi dizer que príncipes atravessam mares por uma princesa. Eu não tenho barco, mas tenho pernas, coragem e esta carta." },
+				{ "tons": ["sincero"], "texto": "Você é a minha melhor amiga. E é por isso que dá tanto medo escrever o resto: eu me apaixonei por você, e não sei se você sente o mesmo." }
+			]
+		},
+		{
+			"id": "o_rei",
+			"_leia_me": "O que Zaion fez quando o rei o humilhou (memórias enfrentou_rei, calou, desafiou_rei, defendeu).",
+			"variantes": [
+				{ "tons": [], "evita": ["memoria:calou"], "texto": "Seu pai me pôs de joelhos na lama. Não tem problema. Foi de joelhos que eu vi melhor o quanto você é corajosa." },
+				{ "tons": [], "requer": ["memoria:enfrentou_rei"], "marca": "Ele respondeu ao rei com a verdade da terra.", "texto": "Eu disse ao seu pai que os pés sujos são da terra que enche a mesa dele. Ainda acho. E acho que você também." },
+				{ "tons": [], "requer": ["memoria:calou"], "marca": "Ele se calou diante do rei, por ela.", "texto": "Naquele dia eu fiquei calado diante do rei. Fiquei calado porque tive medo, e porque cada palavra minha ia virar castigo para você. Esta carta é tudo o que eu engoli." },
+				{ "tons": [], "requer": ["memoria:desafiou_rei"], "marca": "Ele desafiou o rei na frente da vila.", "texto": "Eu disse ao seu pai que ele humilhou a própria filha. Ele quase me mandou para a muralha. Diria de novo." },
+				{ "tons": [], "requer": ["memoria:defendeu"], "marca": "Ele a defendeu, mesmo de joelhos.", "texto": "Seu pai disse que eu não tinha o direito nem de dizer o seu nome. Então vou escrevê-lo: {princesa}. {princesa}. {princesa}." }
+			]
+		},
+		{
+			"id": "mundo",
+			"variantes": [
+				{ "tons": [], "texto": "Uma vez você perguntou por que aqui embaixo há tanta fome enquanto lá em cima sobra pão. Pensei muito nisso. Acho que é porque as muralhas não deixam os olhares passarem. Mas o seu passou." },
+				{ "tons": [], "texto": "Seu pai me pôs de joelhos na lama. Mas, de lá de baixo, o céu era o mesmo que ele vê da torre. Isso ele não consegue tirar de mim." },
+				{ "tons": ["sincero"], "texto": "Aqui na {vila} a gente divide a sopa, os remendos e as histórias. Não temos muito, mas temos uns aos outros. Eu queria que você conhecesse isso também, sem precisar se disfarçar." },
+				{ "tons": ["poetico"], "texto": "Lá de cima, nossas casas parecem estrelas caídas. Daqui de baixo, o seu castelo parece a lua: bonito, distante e frio. Talvez você consiga aquecê-lo um pouco." },
+				{ "tons": ["ousado"], "texto": "Um dia {reino} vai ter uma rainha que já pisou na lama da {vila}. E eu quero estar na praça para aplaudir." },
+				{ "tons": ["timido"], "texto": "Eu não entendo muito de reis nem de leis. Mas entendo de gente com frio. E acho que você também entendeu, todas aquelas tardes." },
+				{ "tons": ["sincero", "ousado"], "texto": "Não quero que você desça até aqui por pena. Quero que desça porque aqui também tem música, riso e gente que vale a pena conhecer." },
+				{ "tons": [], "requer": ["conversou:dona_ana"], "texto": "A Dona Ana chorou quando viu quem você era. Depois disse que sempre soube. A {vila} inteira diz que sempre soube." },
+				{ "tons": [], "requer": ["memoria:historia_da_rainha"], "marca": "O segredo do Seu Tonho sobre a rainha.", "texto": "O Seu Tonho me contou que a sua mãe sentava no mesmo lugar que a gente, do lado do balde. Vinte anos antes de nós." }
+			]
+		},
+		{
+			"id": "jornada",
+			"variantes": [
+				{ "tons": [], "texto": "Se esta carta chegou às suas mãos, é porque passei por todos os guardas do reino. Não sou herói. Só sou teimoso." },
+				{ "tons": [], "texto": "Seu pai trancou a torre e dobrou os guardas. Ele só esqueceu que eu conheço cada sombra deste reino." },
+				{ "tons": ["poetico"], "texto": "Se você está lendo isto, atravessei o reino como quem atravessa um rio: pedra por pedra, escondido nas sombras e guiado pela luz da janela da sua torre." },
+				{ "tons": ["timido"], "texto": "Se estou aí agora, na sua frente, provavelmente estou vermelho e calado. Por isso escrevi: o papel não gagueja." },
+				{ "tons": ["ousado"], "texto": "Se os guardas tentarem me levar depois que você ler isto, terá valido a pena. Mas prefiro que não levem: ainda quero ouvir a sua resposta." },
+				{ "tons": ["sincero"], "texto": "Sei que gente como eu não entra no palácio. Entrei mesmo assim, porque você merecia saber a verdade." }
+			]
+		},
+		{
+			"id": "caminho",
+			"tipo": "fragmentos",
+			"maximo": 3,
+			"_leia_me": "Frases sobre a jornada até a torre. Usam condições da jornada (pulos>=, escondido>=, perseguicoes>=, minutos<, conversou:id...). Veja docs/COMO_CRIAR.md.",
+			"inicio": "",
+			"variantes": [
+				{ "tons": [], "requer": ["conversas>=5"], "grupo": "gente", "marca": "Ele falou com quase toda a vila antes de subir.", "texto": "Contei para quase a {vila} inteira aonde eu ia, e ninguém me mandou desistir." },
+				{ "tons": [], "requer": ["conversas<1"], "grupo": "gente", "marca": "Ele subiu sem contar a ninguém.", "texto": "Não contei a ninguém. Achei que, se falasse em voz alta, ia perder a coragem." },
+				{ "tons": [], "requer": ["conversas>=3"], "evita": ["conversas>=5"], "grupo": "gente", "texto": "Ouvi conselhos da Dona Ana, do Pedrinho e de mais gente do que eu consigo lembrar." },
+				{ "tons": [], "requer": ["escondido>=60"], "grupo": "furtivo", "marca": "Muito tempo escondido nas moitas.", "texto": "Passei tanto tempo agachado nas moitas que o meu joelho agora tem cheiro de grama." },
+				{ "tons": [], "requer": ["escondido<4", "capturas<1"], "grupo": "furtivo", "marca": "Ele atravessou a cidade sem se esconder.", "texto": "Andei de cabeça erguida pelo meio das ruas, sem me esconder de ninguém. Não sei se foi coragem ou burrice." },
+				{ "tons": [], "requer": ["pulos>=30"], "grupo": "pulos", "marca": "Ele pulou mais de trinta vezes no caminho.", "texto": "Pulei tantos muros, caixotes e escombros que acho que aprendi a voar um pouco." },
+				{ "tons": [], "requer": ["perseguicoes>=1", "capturas<1"], "grupo": "guardas", "marca": "Ele escapou de uma perseguição.", "texto": "Um guarda correu atrás de mim e eu escapei. Meu coração ainda não voltou para o lugar." },
+				{ "tons": [], "requer": ["capturas>=2"], "grupo": "guardas", "texto": "Fui arrastado de volta pelos guardas mais de uma vez. E voltei mais de uma vez." },
+				{ "tons": [], "requer": ["minutos<6"], "grupo": "tempo", "marca": "Ele chegou depressa: não aguentava esperar.", "texto": "Subi a cidade quase correndo. Não aguentava esperar nem mais uma hora." },
+				{ "tons": [], "requer": ["minutos>=18"], "grupo": "tempo", "marca": "Ele demorou, criando coragem.", "texto": "Levei a noite quase inteira. Parei muitas vezes para olhar a sua janela lá no alto e criar coragem." },
+				{ "tons": [], "requer": ["conversou:dona_ana"], "grupo": "rota", "texto": "Pulei a fenda do muro oeste, por cima dos escombros, do jeito que a Dona Ana contou." },
+				{ "tons": [], "requer": ["conversou:rosa"], "grupo": "rota", "texto": "Entrei pela porta da cozinha, que a prima da Rosa esqueceu aberta... de propósito." },
+				{ "tons": [], "requer": ["conversou:ze_pescador", "noite"], "grupo": "rota", "texto": "Esperei a lua passar da torre, como o Zé ensinou." },
+				{ "tons": [], "requer": ["conversou:tiao"], "marca": "Você conversou com o Tião no pasto.", "texto": "Passei pelos Campos, onde o moinho gira devagar e um menino cuida de ovelhas que têm mais nome do que eu." },
+				{ "tons": [], "requer": ["conversou:benedita"], "marca": "A Vó Benedita reconheceu você pelo passo.", "texto": "No Beco da Maré, uma senhora que não enxerga me disse que eu piso como quem leva uma carta. Ela tinha razão." }
+			]
+		},
+		{
+			"id": "pedido",
+			"variantes": [
+				{ "tons": [], "texto": "Não peço nada. Só queria que, quando você olhar para a {vila} à noite, soubesse que uma daquelas luzes está acesa por sua causa." },
+				{ "tons": [], "texto": "Obrigado por todas as vezes que você desceu. Cada uma delas fez a {vila} parecer o centro do mundo." },
+				{ "tons": ["poetico"], "texto": "Se um dia quiser descer de novo, estarei no poço, esperando o entardecer e você, nessa ordem ou na ordem que você preferir." },
+				{ "tons": ["timido"], "texto": "Se quiser, pode esquecer esta carta. Mas, se não quiser... eu ficaria muito, muito feliz em ver você outra vez." },
+				{ "tons": ["ousado"], "texto": "Quando abrirem essa torre, desça até a praça. Eu levo o pão, você leva o sorriso. Combinado?" },
+				{ "tons": ["sincero"], "texto": "Talvez não exista lugar para nós dois em reino nenhum. Mas existe lugar para você no meu coração, e lá não tem muralha." }
+			]
+		},
+		{
+			"id": "assinatura",
+			"variantes": [
+				{ "tons": [], "texto": "Com todo o meu coração,\n{protagonista}" },
+				{ "tons": ["poetico"], "texto": "Seu, sob o mesmo céu,\n{protagonista}" },
+				{ "tons": ["timido"], "texto": "Do seu amigo do poço,\n{protagonista}" },
+				{ "tons": ["ousado"], "texto": "Seu, se você quiser,\n{protagonista}" },
+				{ "tons": ["sincero"], "texto": "Com carinho e verdade,\n{protagonista}, da {vila}" },
+				{ "tons": [], "requer": ["memoria:pao_no_bolso"], "evita": ["memoria:pao_para_jonas"], "texto": "Do {protagonista}, que ainda tem metade de um pão no bolso." },
+				{ "tons": [], "requer": ["memoria:promessa_carta"], "texto": "Do {protagonista}, que prometeu e entregou." }
+			]
+		}
+	],
+	"pos_escritos": {
+		"capturas": [
+			{ "condicao": "nunca_capturado", "texto": "P.S.: Nenhum guarda me viu no caminho. Acho que o amor deixa a gente mais leve.", "evita": ["perseguicoes>=1"] },
+			{ "condicao": "nunca_capturado", "texto": "P.S.: Passei por todos os guardas sem ser visto. Talvez eu devesse virar espião... mas prefiro virar seu amigo.", "evita": ["perseguicoes>=1"] },
+			{ "condicao": "nunca_capturado", "requer": ["perseguicoes>=1"], "texto": "P.S.: Um guarda chegou a correr atrás de mim, mas ninguém me pegou. Acho que o amor deixa a gente rápido." },
+			{ "condicao": "capturado_pouco", "texto": "P.S.: Fui pego {capturas} vez(es) no caminho. Por favor, não conte isso ao seu pai. Ele já não gosta muito de mim." },
+			{ "condicao": "capturado_muito", "texto": "P.S.: Os guardas me pegaram {capturas} vezes. A esta altura eles já sabem o meu nome. Diga a eles que mandei lembranças." }
+		],
+		"hora": [
+			{ "condicao": "entardecer", "texto": "P.P.S.: Cheguei ao entardecer, que é a hora mais bonita do dia. Mas acho que agora tem outra." },
+			{ "condicao": "noite", "texto": "P.P.S.: Cheguei de noite. Espero não ter acordado você... a lua insistiu que eu viesse." },
+			{ "condicao": "amanhecer", "texto": "P.P.S.: Passei a noite inteira tentando chegar. Pelo menos vi o sol nascer do lado de cá da muralha." },
+			{ "condicao": "dia", "texto": "P.P.S.: Cheguei em plena luz do dia. Ou sou muito corajoso, ou muito bobo. Talvez os dois." }
+		],
+		"presente_veu": [
+			{ "requer": ["memoria:veu_da_rosa"], "texto": "E junto com a carta vai o seu véu. A Rosa achou no chão, lavou e passou. A {vila} não esqueceu de você." }
+		],
+		"presente_flor": [
+			{ "requer": ["memoria:flor_da_lia"], "texto": "E a flor dentro da carta é da Lia. É flor de lua: só abre de noite. Ela disse que deixa a carta cheirosa." }
+		],
+		"presente_vidro": [
+			{ "requer": ["memoria:vidro_do_mar"], "texto": "E o vidro verde é do Zé. Ele achou no mar hoje cedo e disse que o mar sabia." }
+		],
+		"recado_pedrinho": [
+			{ "requer": ["memoria:recado_pedrinho"], "texto": "E o Pedrinho mandou dizer que aprendeu a assobiar direito. Não aprendeu." }
+		],
+		"pao_do_jonas": [
+			{ "requer": ["memoria:pao_para_jonas"], "marca": "Você deu a metade do pão ao Jonas, no Beco.", "texto": "P.S.: Desculpa, não guardei a metade do seu pão. Dei para um menino do Beco da Maré, o Jonas. Ele riu com a boca cheia de açúcar. Acho que o seu pão virou riso, que é o que você faria." }
+		],
+		"sopa_do_beco": [
+			{ "requer": ["memoria:ajudou_sopa"], "marca": "Você ajudou a Irmã Clara a servir sopa.", "texto": "P.S.: No caminho, ajudei a Irmã Clara a servir sopa no Beco. Tinha mais gente na fila do que tigela. Quando você puder mudar as coisas, começa por lá." }
+		],
+		"trigo": [
+			{ "requer": ["memoria:ajudou_colheita"], "marca": "Você carregou o cesto da Joana até o celeiro.", "texto": "P.S.: Carreguei um cesto de trigo para a Joana, lá nos Campos. Se esta carta chegar com cheiro de palha, a culpa é dela." }
+		]
+	}
+}

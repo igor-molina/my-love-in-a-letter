@@ -1,0 +1,1012 @@
+{
+	"_leia_me_cutscene": "encontro_chegada, encontro_poco, encontro_rei, encontro_torre e encontro_fim formam a cutscene de abertura. As ações (\"acao\", \"acao_fala\" e \"acao_resposta\") controlam gestos, rubor e câmera; \"memoria\" marca algo que a carta pode lembrar. Os diálogos final_memoria_<nome> são ditos no final se o jogador tiver aquela memória. Veja docs/COMO_CRIAR.md, seção 2.1.",
+	"encontro_chegada": [
+		{
+			"quem": "{princesa}",
+			"texto": "Achei que você não vinha! Fugi pela cozinha de novo... a cozinheira já nem finge que não me vê.",
+			"acao": ["gesto:princesa:rir", "feliz:princesa:1"],
+			"escolhas": [
+				{
+					"texto": "Eu viria nem que o poço secasse e o sol esquecesse de se pôr.",
+					"tom": "poetico",
+					"acao_fala": ["gesto:protagonista:estender_mao", "coracoes:protagonista"],
+					"resposta": "Você e suas frases... Um dia ainda vou anotar todas num caderno.",
+					"acao_resposta": ["gesto:princesa:rir", "corar:princesa:0.5", "gesto:protagonista:"],
+					"memoria": "poco_secar"
+				},
+				{
+					"texto": "E-eu cheguei cedo. Bem cedo. Tipo... uma hora antes.",
+					"tom": "timido",
+					"acao_fala": ["gesto:protagonista:cocar_cabeca", "corar:protagonista:1"],
+					"resposta": "Uma hora? Bobo. ...Eu teria vindo antes também, se pudesse.",
+					"acao_resposta": ["feliz:princesa:1", "corar:princesa:0.4", "gesto:princesa:maos_atras"],
+					"memoria": "uma_hora_antes"
+				},
+				{
+					"texto": "Se você não viesse, eu subia até a sua janela.",
+					"tom": "ousado",
+					"acao_fala": ["gesto:protagonista:maos_atras", "feliz:protagonista:1"],
+					"resposta": "Não duvido nada! Você seria preso em dois minutos, sabia?",
+					"acao_resposta": ["gesto:princesa:rir", "feliz:protagonista:0"],
+					"memoria": "janela"
+				},
+				{
+					"texto": "Eu sempre venho. É a melhor hora do meu dia.",
+					"tom": "sincero",
+					"resposta": "Da minha também. Lá em cima tudo é tão... silencioso.",
+					"acao_resposta": ["gesto:princesa:olhar_baixo", "feliz:princesa:0"],
+					"memoria": "melhor_hora"
+				}
+			]
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Olha o que eu trouxe: pão doce da cozinha do palácio. Metade é sua, como sempre.",
+			"acao": ["cena:pao", "gesto:princesa:estender_mao", "feliz:princesa:1", "corar:protagonista:0.3", "gesto:protagonista:", "plano:dois"],
+			"escolhas": [
+				{
+					"texto": "Metade do pão e o dobro da companhia. Eu sempre saio ganhando.",
+					"tom": "poetico",
+					"resposta": "Só você mesmo para fazer um pão parecer um poema.",
+					"acao_resposta": ["corar:princesa:0.8", "gesto:princesa:olhar_baixo", "coracoes:protagonista", "cena:comer:princesa"],
+					"memoria": "pao_poema",
+					"acao_fala": ["cena:dividir_pao"]
+				},
+				{
+					"texto": "Obrigado... (ele guarda a metade dele no bolso, sem comer)",
+					"tom": "timido",
+					"acao_fala": ["cena:dividir_pao", "gesto:protagonista:olhar_baixo"],
+					"resposta": "Vai guardar de novo? É a terceira vez este mês! Você coleciona, é?",
+					"acao_resposta": ["cena:guardar_pao:protagonista", "gesto:princesa:rir", "gesto:protagonista:cocar_cabeca", "corar:protagonista:1"],
+					"memoria": "pao_no_bolso"
+				},
+				{
+					"texto": "Da próxima vez eu trago o pão da Dona Ana. É melhor que o do palácio.",
+					"tom": "ousado",
+					"acao_fala": ["cena:dividir_pao", "gesto:protagonista:maos_atras"],
+					"resposta": "Ha! Não deixe o cozinheiro real ouvir isso.",
+					"acao_resposta": ["gesto:princesa:rir", "gesto:protagonista:", "cena:comer:protagonista"],
+					"memoria": "pao_dona_ana"
+				},
+				{
+					"texto": "Lembra da primeira vez? Você dividiu o pão com o Pedrinho e ele contou para a vila inteira.",
+					"tom": "sincero",
+					"resposta": "Ele até hoje me chama de \"moça do pão\". Eu adoro.",
+					"acao_resposta": ["feliz:princesa:1", "gesto:princesa:maos_juntas", "cena:comer:protagonista", "cena:comer:princesa"],
+					"memoria": "moca_do_pao",
+					"acao_fala": ["cena:dividir_pao"]
+				}
+			]
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Vem, senta. Hoje eu tenho até o último sino antes de sentirem a minha falta.",
+			"acao": ["gesto:princesa:", "feliz:princesa:1"]
+		}
+	],
+	"encontro_poco": [
+		{
+			"quem": "",
+			"texto": "(Os dois se sentam na beira do poço, como fazem há meses. Lá embaixo, a água guarda o céu que vai escurecendo.)",
+			"acao": ["plano:poco", "gesto:princesa:maos_juntas", "feliz:princesa:0", "gesto:protagonista:", "corar:protagonista:0", "corar:princesa:0"]
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Hoje chegou um príncipe de Montclaro. Veio pedir a minha mão. Meu pai sorriu para ele de um jeito que nunca sorriu para mim.",
+			"acao": ["gesto:princesa:olhar_baixo", "olhar:princesa:chao"],
+			"escolhas": [
+				{
+					"texto": "Nenhum príncipe atravessa um reino inteiro como eu atravesso esta praça todo fim de tarde.",
+					"tom": "poetico",
+					"memoria": "principe_poema",
+					"acao_fala": ["coracoes:protagonista"],
+					"resposta": "...Isso foi quase uma declaração, sabia?",
+					"acao_resposta": ["olhar:princesa:", "corar:princesa:0.8", "gesto:princesa:rir"]
+				},
+				{
+					"texto": "E... e você disse sim?",
+					"tom": "timido",
+					"memoria": "medo_de_perder",
+					"acao_fala": ["gesto:protagonista:olhar_baixo", "rosto:protagonista:triste"],
+					"resposta": "Eu não disse nada. Ninguém me perguntou. ...Você ficou pálido, {protagonista}.",
+					"acao_resposta": ["olhar:princesa:", "gesto:princesa:rir", "rosto:protagonista:"]
+				},
+				{
+					"texto": "E ele sabe dividir um pão? Aposto que não sabe nem achar a cozinha.",
+					"tom": "ousado",
+					"memoria": "ciume",
+					"acao_fala": ["gesto:protagonista:bracos_cruzados"],
+					"resposta": "Ha! Está com ciúmes, é? ...Não precisa. Ele tem cheiro de perfume de sapo.",
+					"acao_resposta": ["olhar:princesa:", "gesto:princesa:rir", "gesto:protagonista:"]
+				},
+				{
+					"texto": "E você? O que você quer?",
+					"tom": "sincero",
+					"memoria": "pergunta_o_que_quer",
+					"resposta": "...Ninguém nunca me pergunta isso. Acho que eu quero escolher. Pelo menos uma coisa na vida.",
+					"acao_resposta": ["olhar:princesa:", "gesto:princesa:maos_juntas", "corar:princesa:0.3"]
+				}
+			]
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Mas chega de palácio. E você, o que fez hoje?",
+			"acao": ["feliz:princesa:1", "gesto:princesa:maos_atras"],
+			"escolhas": [
+				{
+					"texto": "Ajudei o Zé a remendar a rede. Achei uma concha que parece uma lua cheia. É sua.",
+					"tom": "poetico",
+					"memoria": "concha_lua",
+					"acao_fala": ["gesto:protagonista:estender_mao"],
+					"resposta": "Uma lua de bolso! Vou esconder debaixo do travesseiro.",
+					"acao_resposta": ["feliz:princesa:1", "corar:princesa:0.5", "gesto:protagonista:"]
+				},
+				{
+					"texto": "Carreguei a lenha da Dona Ana. Ela mandou um beijo... e um aviso: \"cuidado com esse menino\".",
+					"tom": "timido",
+					"memoria": "recado_dona_ana",
+					"acao_fala": ["gesto:protagonista:cocar_cabeca", "corar:protagonista:0.6"],
+					"resposta": "Cuidado com você? Ela não te conhece. Você é a pessoa menos perigosa da {vila}.",
+					"acao_resposta": ["gesto:princesa:rir", "gesto:protagonista:"]
+				},
+				{
+					"texto": "Ensaiei uma coisa para te dizer. Mas só conto mais tarde.",
+					"tom": "ousado",
+					"memoria": "ensaio",
+					"acao_fala": ["feliz:protagonista:1"],
+					"resposta": "Mais tarde? Agora eu vou ficar a tarde inteira curiosa!",
+					"acao_resposta": ["gesto:princesa:maos_juntas", "corar:princesa:0.6", "feliz:protagonista:0"]
+				},
+				{
+					"texto": "Ensinei o Pedrinho a assobiar. A {vila} inteira me odeia agora.",
+					"tom": "sincero",
+					"memoria": "assobio",
+					"resposta": "Então é por isso que eu ouvi um passarinho desafinado a tarde toda!",
+					"acao_resposta": ["gesto:princesa:rir", "feliz:princesa:1"]
+				}
+			]
+		},
+		{
+			"quem": "",
+			"texto": "(O sol some atrás dos telhados. Uma a uma, as estrelas acendem sobre a {vila}.)",
+			"acao": ["plano:ceu", "olhar:princesa:ceu", "olhar:protagonista:ceu", "feliz:princesa:0"]
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Olha... a primeira estrela. Minha mãe dizia que as estrelas são cartas que alguém escreveu e não teve coragem de entregar.",
+			"acao": ["plano:manter", "gesto:princesa:maos_juntas"],
+			"escolhas": [
+				{
+					"texto": "Então o céu está cheio de gente covarde. ...Eu não quero virar estrela.",
+					"tom": "poetico",
+					"memoria": "estrelas_cartas",
+					"acao_fala": ["olhar:protagonista:"],
+					"resposta": "Não? Você daria uma estrela bonita. Mas eu prefiro você aqui embaixo.",
+					"acao_resposta": ["olhar:princesa:", "corar:princesa:0.8", "coracoes:princesa"]
+				},
+				{
+					"texto": "(Ele não olha para o céu. Olha para ela.)",
+					"tom": "timido",
+					"memoria": "olhou_ela",
+					"acao_fala": ["olhar:protagonista:", "corar:protagonista:1"],
+					"resposta": "...{protagonista}? A estrela é lá em cima, bobo.",
+					"acao_resposta": ["olhar:princesa:", "corar:princesa:1", "gesto:princesa:olhar_baixo"]
+				},
+				{
+					"texto": "Então eu vou entregar a minha. Pessoalmente. Nem que eu tenha que subir até lá.",
+					"tom": "ousado",
+					"memoria": "promessa_carta",
+					"acao_fala": ["olhar:protagonista:", "gesto:protagonista:estender_mao"],
+					"resposta": "Sua o quê? Você escreve cartas? Para quem?",
+					"acao_resposta": ["olhar:princesa:", "gesto:princesa:maos_atras", "corar:princesa:0.6", "gesto:protagonista:"]
+				},
+				{
+					"texto": "Você sente falta dela?",
+					"tom": "sincero",
+					"memoria": "mae",
+					"acao_fala": ["olhar:protagonista:"],
+					"resposta": "Todo dia. Ela descia até a {vila} também, sabia? Escondida, como eu. ...Ela ia gostar de você.",
+					"acao_resposta": ["olhar:princesa:", "gesto:princesa:olhar_baixo", "rosto:princesa:triste"]
+				}
+			]
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Sabe o que eu mais gosto aqui embaixo? Ninguém me olha como se eu fosse uma coroa andando. Você me olha como... como se eu fosse só eu.",
+			"acao": ["plano:poco", "rosto:princesa:", "gesto:princesa:maos_juntas", "feliz:princesa:1"],
+			"escolhas": [
+				{
+					"texto": "Eu te olho como quem olha o entardecer: com medo de piscar e perder.",
+					"tom": "poetico",
+					"acao_fala": ["coracoes:protagonista"],
+					"resposta": "...Você não devia dizer essas coisas assim, do nada.",
+					"acao_resposta": ["corar:princesa:1", "gesto:princesa:olhar_baixo", "feliz:princesa:0"],
+					"memoria": "entardecer"
+				},
+				{
+					"texto": "Eu... não sei olhar para você de outro jeito.",
+					"tom": "timido",
+					"acao_fala": ["gesto:protagonista:olhar_baixo", "corar:protagonista:1"],
+					"resposta": "Ainda bem.",
+					"acao_resposta": ["feliz:princesa:1", "corar:princesa:0.6", "gesto:protagonista:"],
+					"memoria": "so_voce"
+				},
+				{
+					"texto": "Porque para mim você nunca foi a princesa. Você é a {princesa}.",
+					"tom": "ousado",
+					"acao_fala": ["gesto:protagonista:estender_mao"],
+					"resposta": "Fala assim de novo e eu fujo do palácio de vez, hein?",
+					"acao_resposta": ["gesto:princesa:rir", "corar:princesa:1", "gesto:protagonista:"],
+					"memoria": "nunca_princesa"
+				},
+				{
+					"texto": "Porque você é a minha melhor amiga. ...Entre outras coisas.",
+					"tom": "sincero",
+					"acao_fala": ["corar:protagonista:0.8"],
+					"resposta": "\"Entre outras coisas\"? Que outras coisas?",
+					"acao_resposta": ["gesto:princesa:maos_atras", "feliz:princesa:0", "corar:princesa:0.5"],
+					"memoria": "entre_outras_coisas"
+				}
+			]
+		},
+		{
+			"quem": "",
+			"texto": "({protagonista} respira fundo. Faz meses que ele ensaia o que vai dizer agora.)",
+			"acao": ["plano:poco", "corar:protagonista:1", "gesto:protagonista:maos_juntas", "feliz:princesa:0", "feliz:protagonista:0"]
+		},
+		{
+			"quem": "{protagonista}",
+			"texto": "{princesa}... tem uma coisa que eu queria te contar há muito tempo. Eu... eu...",
+			"acao": ["gesto:protagonista:estender_mao", "coracoes:protagonista"]
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Você... o quê?",
+			"acao": ["gesto:princesa:maos_juntas", "corar:princesa:0.7", "feliz:princesa:0"]
+		}
+	],
+	"encontro_rei": [
+		{
+			"quem": "{rei}",
+			"texto": "{princesa}.",
+			"acao": ["plano:rei", "rosto:rei:malvado", "gesto:rei:maos_na_cintura", "corar:protagonista:0", "corar:princesa:0"]
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "P-pai... eu posso explicar...",
+			"acao": ["gesto:princesa:maos_juntas", "rosto:princesa:triste"]
+		},
+		{
+			"quem": "{rei}",
+			"texto": "Explicar? A herdeira de {reino}, fantasiada de lavadeira, sentada na beira de um poço imundo, comendo pão com as mãos.",
+			"acao": ["gesto:rei:apontar"]
+		},
+		{
+			"quem": "{rei}",
+			"texto": "E de conversinha com... isto.",
+			"acao": ["gesto:rei:bracos_cruzados", "gesto:protagonista:olhar_baixo"]
+		},
+		{
+			"quem": "{protagonista}",
+			"texto": "Majestade, a culpa é minha. Ela só queria...",
+			"acao": ["gesto:protagonista:estender_mao", "rosto:protagonista:triste"]
+		},
+		{
+			"quem": "{rei}",
+			"texto": "Você ousa me dirigir a palavra? Um camponês de pés sujos, que cheira a peixe e a fumaça?",
+			"acao": ["gesto:rei:apontar"],
+			"escolhas": [
+				{
+					"texto": "Os pés sujos são da terra que enche a sua mesa, Majestade.",
+					"tom": "poetico",
+					"memoria": "enfrentou_rei",
+					"acao_fala": ["gesto:protagonista:"],
+					"resposta": "Que bonito. Vou mandar gravar isso na sua lápide.",
+					"acao_resposta": ["gesto:rei:bracos_cruzados", "rosto:rei:malvado"]
+				},
+				{
+					"texto": "(Zaion abaixa a cabeça e não diz nada.)",
+					"tom": "timido",
+					"memoria": "calou",
+					"acao_fala": ["gesto:protagonista:olhar_baixo"],
+					"resposta": "Isso. Abaixe a cabeça. Pelo menos o cão sabe quem é o dono.",
+					"acao_resposta": ["gesto:rei:maos_na_cintura"]
+				},
+				{
+					"texto": "Pelo menos eu não humilho a minha própria filha na frente da vila inteira.",
+					"tom": "ousado",
+					"memoria": "desafiou_rei",
+					"acao_fala": ["gesto:protagonista:estender_mao"],
+					"resposta": "...Repita isso, garoto. Repita, e é a última coisa que você diz.",
+					"acao_resposta": ["gesto:rei:apontar", "exclamacao:rei"]
+				},
+				{
+					"texto": "Pode me chamar do que quiser. Mas não fale assim com ela.",
+					"tom": "sincero",
+					"memoria": "defendeu",
+					"resposta": "\"Ela\"? Você não tem o direito de dizer nem o nome dela.",
+					"acao_resposta": ["gesto:rei:apontar"]
+				}
+			]
+		},
+		{
+			"quem": "{rei}",
+			"texto": "Guarda. Ensine a ele onde é o lugar dele.",
+			"acao": ["gesto:rei:bracos_cruzados"]
+		},
+		{
+			"quem": "",
+			"texto": "(O guarda empurra {protagonista}, que cai de joelhos na lama.)",
+			"acao": ["cena:empurrar", "exclamacao:princesa", "gesto:princesa:surpresa"]
+		},
+		{
+			"quem": "{rei}",
+			"texto": "Ajoelhado. Assim está melhor. É desse jeito que a gente da {vila} deve olhar para a coroa: de baixo.",
+			"acao": ["plano:humilhacao", "gesto:rei:maos_na_cintura"]
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Pai, pare! Ele é meu amigo!",
+			"acao": ["gesto:princesa:estender_mao"]
+		},
+		{
+			"quem": "{rei}",
+			"texto": "Amigo? Princesas não têm amigos na lama, {princesa}. Têm súditos.",
+			"acao": ["gesto:rei:apontar"]
+		},
+		{
+			"quem": "{rei}",
+			"texto": "E tire esse trapo da cabeça. Você é uma vergonha para o nome da sua mãe.",
+			"acao": ["gesto:rei:estender_mao"]
+		},
+		{
+			"quem": "",
+			"texto": "(O rei arranca o véu. Os cabelos dourados caem sobre os ombros... e a {vila} inteira vê quem ela é.)",
+			"acao": ["cena:tirar_veu", "plano:princesa", "gesto:princesa:olhar_baixo", "lagrimas:princesa", "gesto:rei:bracos_cruzados"]
+		},
+		{
+			"quem": "",
+			"texto": "(Um silêncio corre pela praça. Alguém deixa cair um balde.)",
+			"acao": ["cena:multidao", "plano:multidao"]
+		},
+		{
+			"quem": "Dona Ana",
+			"texto": "Minha Nossa Senhora... é a princesa."
+		},
+		{
+			"quem": "Seu Tonho",
+			"texto": "A moça do pão... era a filha do rei esse tempo todo?"
+		},
+		{
+			"quem": "Pedrinho",
+			"texto": "Eu SABIA! Eu falei que ela era bonita demais pra ser lavadeira!"
+		},
+		{
+			"quem": "Rosa",
+			"texto": "Shh, Pedrinho! Abaixa a cabeça!"
+		},
+		{
+			"quem": "{rei}",
+			"texto": "Estão vendo? A princesa de vocês. Olhem bem, porque é a última vez.",
+			"acao": ["plano:rei", "gesto:rei:bracos_cruzados", "rosto:rei:malvado"]
+		},
+		{
+			"quem": "{rei}",
+			"texto": "Descer escondida, como uma ladra. Rir com um camponês. Agora o reino inteiro vai rir de mim. De nós.",
+			"acao": ["gesto:rei:apontar"]
+		},
+		{
+			"quem": "{rei}",
+			"texto": "A partir de hoje você não sai mais da torre. Nem para o jardim. Nem para a capela. Nunca mais.",
+			"acao": ["gesto:rei:maos_na_cintura"]
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Não... por favor...",
+			"acao": ["lagrimas:princesa", "gesto:princesa:maos_juntas"]
+		},
+		{
+			"quem": "{protagonista}",
+			"texto": "{princesa}!",
+			"acao": ["exclamacao:protagonista"]
+		},
+		{
+			"quem": "{rei}",
+			"texto": "E você, garoto: se eu vir a sua cara perto do castelo, ela vai enfeitar uma estaca da muralha.",
+			"acao": ["plano:humilhacao", "gesto:rei:apontar"]
+		},
+		{
+			"quem": "{rei}",
+			"texto": "Levem a princesa.",
+			"acao": ["gesto:rei:bracos_cruzados"]
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "{protagonista}... me desculpa.",
+			"acao": ["plano:princesa", "lagrimas:princesa", "gesto:princesa:olhar_baixo"],
+			"memoria": "me_desculpa"
+		}
+	],
+	"encontro_torre": [
+		{
+			"quem": "",
+			"texto": "(Os portões do castelo se fecham com um estrondo. Lá no alto, uma única janela se acende na torre.)"
+		}
+	],
+	"encontro_fim": [
+		{
+			"quem": "",
+			"texto": "Naquela noite, {protagonista} não dormiu. Escreveu numa carta tudo o que não teve tempo de dizer na beira do poço."
+		},
+		{
+			"quem": "",
+			"texto": "Os guardas dobraram a vigia. Ninguém da {vila} chega perto do castelo... e ninguém entra no palácio."
+		},
+		{
+			"quem": "",
+			"texto": "Mas ele vai entrar. Sem ser visto. A carta vai chegar até a torre."
+		}
+	],
+	"dona_ana": [
+		{
+			"quem": "Dona Ana",
+			"texto": "Ai, meu filho... eu vi tudo. O rei não tinha o direito de pôr você de joelhos na frente da {vila}."
+		},
+		{
+			"quem": "Dona Ana",
+			"texto": "Quando eu era moça, ouvi dizer que o muro oeste do castelo tem uma rachadura escondida atrás dos arbustos. Mas isso é história de velha..."
+		},
+		{
+			"quem": "Dona Ana",
+			"texto": "Eu te disse para ter cuidado com aquela moça. Mas olha esses olhos... não adianta, né? Vai. E leva um pedaço do meu pão, para dar sorte.",
+			"memoria": "pao_da_dona_ana",
+			"acao": []
+		}
+	],
+	"pedrinho": [
+		{
+			"quem": "Pedrinho",
+			"texto": "Você vai atrás dela, né? Eu sabia! A moça do pão é a PRINCESA! Ninguém acredita que eu dividi pão com a princesa!"
+		},
+		{
+			"quem": "Pedrinho",
+			"texto": "Segredo: os guardas são meio surdos. Se você andar agachado, eles nem escutam. E num arbusto, agachado, você fica invisível!"
+		},
+		{
+			"quem": "Pedrinho",
+			"texto": "Fala pra ela que eu aprendi a assobiar direito. Fiiiu! ...Quase.",
+			"memoria": "recado_pedrinho"
+		}
+	],
+	"mercador": [
+		{
+			"quem": "Mercador Bento",
+			"texto": "Hmpf. Você não é aquele que o rei pôs de joelhos na lama? A {vila} inteira está comentando."
+		},
+		{
+			"quem": "Mercador Bento",
+			"texto": "E não adianta pensar no castelo. Os guardas trocam de turno ao anoitecer, mas os lampiões continuam acesos a noite toda."
+		}
+	],
+	"jardineiro": [
+		{
+			"quem": "Jardineiro Teo",
+			"texto": "Eu cuido dos jardins da nobreza há trinta anos e nunca me deixaram entrar no salão."
+		},
+		{
+			"quem": "Jardineiro Teo",
+			"texto": "Se está procurando a rachadura no muro oeste, siga os arbustos. Tem entulho no buraco: vai ter que pular."
+		},
+		{
+			"quem": "Jardineiro Teo",
+			"texto": "E lá dentro... a porta da cozinha, do lado leste do palácio, nunca fica trancada. Eu não vi você, e você não me viu."
+		}
+	],
+	"final_chegada": [
+		{
+			"quem": "{princesa}",
+			"texto": "{protagonista}?! Você... entrou no palácio? Se o meu pai te encontrar aqui..."
+		},
+		{
+			"quem": "{protagonista}",
+			"texto": "Naquele dia, no poço, eu não consegui terminar o que estava dizendo. Então eu escrevi."
+		},
+		{
+			"quem": "",
+			"texto": "(Você entrega a carta. {princesa} quebra o selo e lê em silêncio, à luz da vela.)"
+		}
+	],
+	"final_reacao_poetico": [
+		{
+			"quem": "{princesa}",
+			"texto": "Ninguém nunca escreveu assim para mim. Nem os poetas da corte."
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Uma torre não segura quem recebe uma carta dessas. Um dia eu desço de novo... e dessa vez não vou fugir de ninguém."
+		}
+	],
+	"final_reacao_timido": [
+		{
+			"quem": "{princesa}",
+			"texto": "Então era isso que você ia dizer naquele dia..."
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Seu bobo. Eu também queria te dizer uma coisa. ...Mas agora você vai ter que voltar para ouvir."
+		}
+	],
+	"final_reacao_ousado": [
+		{
+			"quem": "{princesa}",
+			"texto": "Você invadiu o palácio do meu pai só para me dizer isso?"
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Então da próxima vez traga uma corda. Eu vou com você."
+		}
+	],
+	"final_reacao_sincero": [
+		{
+			"quem": "{princesa}",
+			"texto": "Obrigada por me contar a verdade. Sobre você... e sobre o que eu sou para você."
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Eu ainda não sei dizer o que você é para mim. Mas sei que não quero que você pare de vir."
+		}
+	],
+	"seu_tonho": [
+		{
+			"quem": "Seu Tonho",
+			"texto": "Sabe, garoto, há vinte anos outra moça de véu descia até este mesmo poço. A rainha. A mãe dela."
+		},
+		{
+			"quem": "Seu Tonho",
+			"texto": "O rei também era outro homem naquele tempo. Ria alto, dançava na festa da colheita. Quando a rainha se foi, ele trancou o riso junto com ela."
+		},
+		{
+			"quem": "Seu Tonho",
+			"texto": "Diga à menina que a mãe dela sentava bem ali, do lado do balde. Ela vai gostar de saber.",
+			"memoria": "historia_da_rainha"
+		}
+	],
+	"lia": [
+		{
+			"quem": "Lia",
+			"texto": "Você é o moço que estava com a princesa! Ela chorou. Princesa pode chorar?"
+		},
+		{
+			"quem": "Lia",
+			"texto": "Toma. É uma flor de lua, só abre de noite. Põe na carta. Flor deixa carta cheirosa.",
+			"memoria": "flor_da_lia"
+		}
+	],
+	"ze_pescador": [
+		{
+			"quem": "Zé Pescador",
+			"texto": "Ô Zaion. Vai subir, né? Tá na sua cara. Teimoso igual maré."
+		},
+		{
+			"quem": "Zé Pescador",
+			"texto": "Conselho de pescador: os guardas da muralha trocam de posto quando a lua passa da torre. Quem espera, pesca."
+		},
+		{
+			"quem": "Zé Pescador",
+			"texto": "E leva isto. Vidro do mar, verde da cor dos olhos dela. Achei hoje cedo. Acho que o mar sabia.",
+			"memoria": "vidro_do_mar"
+		}
+	],
+	"rosa": [
+		{
+			"quem": "Rosa",
+			"texto": "Olha o que eu achei no chão, pisoteado... o véu dela. Lavei e passei. Ficou bonito de novo."
+		},
+		{
+			"quem": "Rosa",
+			"texto": "Leva para ela. Lá em cima não deixam ela usar, mas pelo menos ela sabe que a {vila} não esqueceu.",
+			"memoria": "veu_da_rosa"
+		},
+		{
+			"quem": "Rosa",
+			"texto": "E entra pela cozinha do palácio. A cozinheira é minha prima. Ela vive esquecendo a porta aberta... de propósito."
+		}
+	],
+	"final_memoria_veu_da_rosa": [
+		{
+			"quem": "{princesa}",
+			"texto": "Esse é... o meu véu? Lavado, dobrado... A {vila} guardou para mim?"
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Diz para a Rosa que eu vou devolver a gentileza. Um dia. Pessoalmente."
+		}
+	],
+	"final_memoria_historia_da_rainha": [
+		{
+			"quem": "{princesa}",
+			"texto": "Do lado do balde... Era ali que ela sentava? A gente sentava no mesmo lugar que ela, {protagonista}. Esse tempo todo."
+		}
+	],
+	"final_memoria_pao_para_jonas": [
+		{
+			"quem": "{princesa}",
+			"texto": "Zaion... cadê a metade do pão?"
+		},
+		{
+			"quem": "{protagonista}",
+			"texto": "Dei pra um menino do Beco. O Jonas. Ele disse que era pão de princesa."
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "...É por isso que eu desço até a vila, sabia? Por causa de gente como você."
+		}
+	],
+	"final_memoria_pao_no_bolso": [
+		{
+			"quem": "{protagonista}",
+			"texto": "E... ainda tenho a metade do pão. Guardei. Está meio amassado."
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Você é impossível. ...Me dá. Vamos dividir de novo. Aqui. Agora."
+		}
+	],
+	"final_memoria_flor_da_lia": [
+		{
+			"quem": "{princesa}",
+			"texto": "Tem uma flor de lua dentro da carta. Está se abrindo... olha, {protagonista}. Ela abriu."
+		}
+	],
+	"final_memoria_vidro_do_mar": [
+		{
+			"quem": "{princesa}",
+			"texto": "Um vidro do mar verde. Da cor dos meus olhos? Quem te disse isso? ...Você reparou."
+		}
+	],
+	"final_memoria_promessa_carta": [
+		{
+			"quem": "{princesa}",
+			"texto": "Você disse que ia entregar pessoalmente. Eu achei que fosse só jeito de falar."
+		}
+	],
+	"final_memoria_desafiou_rei": [
+		{
+			"quem": "{princesa}",
+			"texto": "Ninguém nunca respondeu o meu pai daquele jeito. Eu fiquei com medo por você. E... orgulhosa."
+		}
+	],
+	"final_memoria_enfrentou_rei": [
+		{
+			"quem": "{princesa}",
+			"texto": "\"A terra que enche a sua mesa.\" Eu repeti isso a noite inteira, sabia? Baixinho, para ele não ouvir."
+		}
+	],
+	"final_memoria_defendeu": [
+		{
+			"quem": "{princesa}",
+			"texto": "Você ficou de joelhos e mesmo assim me defendeu. Ninguém nunca fez isso por mim."
+		}
+	],
+	"final_memoria_calou": [
+		{
+			"quem": "{princesa}",
+			"texto": "Naquele dia você ficou quieto. Eu entendi. ...Mas esta carta disse tudo o que você não disse."
+		}
+	],
+	"bento": [
+		{
+			"quem": "Seu Bento",
+			"texto": "Ô, rapaz. Cuidado onde pisa, que esses repolhos já têm dono: metade é do rei, a outra metade é do imposto do rei."
+		},
+		{
+			"quem": "Seu Bento",
+			"texto": "Pra gente sobra o talo. Mas talo cozido com paciência vira sopa. A Irmã Clara, lá do Beco, que o diga."
+		},
+		{
+			"quem": "Seu Bento",
+			"texto": "Se for subir pro castelo de noite, vai pelo meio do trigo. Trigo alto esconde até boi, quanto mais um moço magrelo."
+		}
+	],
+	"joana": [
+		{
+			"quem": "Joana",
+			"texto": "Ai, minhas costas... Esse cesto pesa mais que saudade, Zaion."
+		},
+		{
+			"quem": "Joana",
+			"texto": "E o celeiro lá longe, rindo da minha cara.",
+			"escolhas": [
+				{
+					"texto": "Deixa comigo. Eu levo até o celeiro.",
+					"memoria": "ajudou_colheita",
+					"resposta": "Ô, menino de ouro! Olha só, ficou com trigo até no cabelo. Se a princesinha visse o coração que tem aqui embaixo..."
+				},
+				{
+					"texto": "Força, Joana. A colheita já está quase no fim.",
+					"resposta": "Quase no fim pra começar outra, isso sim. Mas obrigada pela força, viu?"
+				}
+			]
+		}
+	],
+	"quirino": [
+		{
+			"quem": "Seu Quirino",
+			"texto": "O moinho não para nunca, filho. Quando o vento cansa, quem gira sou eu."
+		},
+		{
+			"quem": "Seu Quirino",
+			"texto": "Antigamente a farinha boa ficava aqui embaixo. Hoje sobe toda pro castelo... e desce de volta como pão que a gente não pode comprar."
+		},
+		{
+			"quem": "Seu Quirino",
+			"texto": "Quer saber um segredo? A farinha daquele pão doce que a moça do véu traz é daqui. Ela sempre pagou em dobro. Escondida do pai.",
+			"memoria": "farinha_do_moinho"
+		}
+	],
+	"tiao": [
+		{
+			"quem": "Tião",
+			"texto": "Psiu! Fala baixo, que a Nuvem é medrosa e a Trovoada morde."
+		},
+		{
+			"quem": "Tião",
+			"texto": "Eu dei nome pra todas. A mais gordinha é a Princesa. Mas não conta pro rei, senão ele tranca ela numa torre também."
+		},
+		{
+			"quem": "Tião",
+			"texto": "Quem manda aqui é o Faísca. Eu só obedeço o cachorro."
+		}
+	],
+	"firmina": [
+		{
+			"quem": "Dona Firmina",
+			"texto": "Pi-pi-pi-pi! Vem, minhas filhas! ...Ah, é você, Zaion. Pensei que era raposa."
+		},
+		{
+			"quem": "Dona Firmina",
+			"texto": "Essas galinhas trabalham mais que o reino inteiro. E o cobrador ainda leva os ovos e deixa as cascas."
+		},
+		{
+			"quem": "Dona Firmina",
+			"texto": "Se um dia precisar andar escondido, repara nas galinhas: quando elas correm, é porque tem gente chegando."
+		}
+	],
+	"galdino": [
+		{
+			"quem": "Seu Galdino",
+			"texto": "Toc, toc, toc... Esse barco foi do meu pai, e do pai dele. Agora é meu e dos cupins."
+		},
+		{
+			"quem": "Seu Galdino",
+			"texto": "Remendo tudo que me trazem: barco, porta, cadeira manca. Só não sei remendar coração. Esse aí no teu peito tá rachado, é?"
+		}
+	],
+	"damiao": [
+		{
+			"quem": "Damião",
+			"texto": "Sai da frente, que caixote de peixe não tem freio!"
+		},
+		{
+			"quem": "Damião",
+			"texto": "Carrego o dia inteiro pros navios do rei. Ganho numa moeda que não compra nem o peixe que eu carrego."
+		},
+		{
+			"quem": "Damião",
+			"texto": "Mas escuta: quando o navio grande atraca, os guardas descem pra conferir a carga. Fica um buraco na vigia lá em cima."
+		}
+	],
+	"irma_clara": [
+		{
+			"quem": "Irmã Clara",
+			"texto": "Boa noite, meu filho. Tem sopa pra quem tem fome e pra quem tem tristeza. Qual das duas é a sua?",
+			"escolhas": [
+				{
+					"texto": "Posso ajudar a servir, Irmã?",
+					"memoria": "ajudou_sopa",
+					"resposta": "Pode, pode! Pega a concha... devagar, que caldo quente não perdoa. Olha só como o Tonico sorriu pra você."
+				},
+				{
+					"texto": "Nenhuma das duas. Só estou de passagem.",
+					"resposta": "Ninguém está só de passagem no Beco, Zaion. A gente sempre deixa um pedaço aqui. Vai com Deus."
+				}
+			]
+		},
+		{
+			"quem": "Irmã Clara",
+			"texto": "A sopa de hoje é de repolho dos Campos, peixe do Zé e o que sobrou de esperança. Dá pra todo mundo, se ninguém repetir duas vezes."
+		}
+	],
+	"lauro": [
+		{
+			"quem": "Seu Lauro",
+			"texto": "Tô na fila desde o almoço. De ontem."
+		},
+		{
+			"quem": "Seu Lauro",
+			"texto": "Brincadeira, moço. Mas a fome não é."
+		}
+	],
+	"cida": [
+		{
+			"quem": "Dona Cida",
+			"texto": "Fui costureira da rainha, sabia? Bordei o primeiro vestidinho da princesa. Hoje só bordo remendo."
+		},
+		{
+			"quem": "Dona Cida",
+			"texto": "Ela tinha os olhos da mãe. Se um dia você a encontrar, diz que a velha Cida lembra."
+		}
+	],
+	"tonico": [
+		{
+			"quem": "Tonico",
+			"texto": "A Irmã deixa repetir se a gente lavar a tigela! Eu lavo três vezes pra garantir."
+		}
+	],
+	"abel": [
+		{
+			"quem": "Seu Abel",
+			"texto": "Trabalhei quarenta anos no porto. O rei me deu uma medalha e tomou a minha casa."
+		},
+		{
+			"quem": "Seu Abel",
+			"texto": "A medalha eu vendi. Foi a melhor sopa que eu já comprei."
+		}
+	],
+	"jonas": [
+		{
+			"quem": "Jonas",
+			"texto": "Moço... tem uma moedinha? Ou um pedaço de qualquer coisa?",
+			"escolhas": [
+				{
+					"texto": "Toma. É metade de um pão doce. Quem fez é a pessoa mais gentil do reino.",
+					"requer": ["memoria:pao_no_bolso"],
+					"memoria": "pao_para_jonas",
+					"resposta": "...É doce! Tem açúcar em cima! Moço... isso é pão de princesa!"
+				},
+				{
+					"texto": "Vai lá na Irmã Clara. Ela está servindo sopa.",
+					"resposta": "A fila tá grande e eu sou pequeno. Mas eu vou."
+				},
+				{
+					"texto": "Agora não tenho nada, Jonas. Mas eu volto.",
+					"resposta": "Todo mundo diz isso. ...Mas você tem cara de quem volta."
+				}
+			]
+		}
+	],
+	"benedita": [
+		{
+			"quem": "Vó Benedita",
+			"texto": "Esse passo eu conheço. Leve, mas apressado. É o menino Zaion, que sobe a ladeira assobiando."
+		},
+		{
+			"quem": "Vó Benedita",
+			"texto": "Eu não enxergo mais, mas escuto tudo. Hoje o castelo está com passo de raiva. Cuidado, menino."
+		},
+		{
+			"quem": "Vó Benedita",
+			"texto": "E você... você está com passo de quem leva uma carta."
+		}
+	],
+	"marta": [
+		{
+			"quem": "Marta",
+			"texto": "Shhh... Ela dormiu agora. Faz três noites que chora de fome."
+		},
+		{
+			"quem": "Marta",
+			"texto": "O pai dela foi recrutado pra guarda do rei. Hoje vigia a muralha que não deixa a gente subir. A vida tem dessas, né?"
+		},
+		{
+			"quem": "Marta",
+			"texto": "O nome dela? Aurora. Igual à princesa... pra ver se puxa a sorte."
+		}
+	],
+	"firmo": [
+		{
+			"quem": "Seu Firmo",
+			"texto": "Chega perto do fogo, rapaz. Fogo de pobre esquenta igual fogo de rico. Só dura menos."
+		},
+		{
+			"quem": "Seu Firmo",
+			"texto": "Já fui marinheiro. Hoje o meu mar é essa fogueira."
+		}
+	],
+	"neide": [
+		{
+			"quem": "Neide",
+			"texto": "Lavo a roupa do castelo e a da vila na mesma água. E sabe que a sujeira é igualzinha?"
+		},
+		{
+			"quem": "Neide",
+			"texto": "Só muda o perfume. E a quantidade de renda."
+		}
+	],
+	"duda": [
+		{
+			"quem": "Duda",
+			"texto": "Não pode falar comigo, eu tô fugindo! ...Tá, pode. Rapidinho. Você também brinca de pega?"
+		}
+	],
+	"caio": [
+		{
+			"quem": "Caio",
+			"texto": "Eu sou o mais rápido da Vila Baixa! Só perco pras galinhas da Dona Firmina."
+		}
+	],
+	"bia": [
+		{
+			"quem": "Bia",
+			"texto": "Quando eu crescer vou ser guarda... pra deixar todo mundo subir."
+		}
+	],
+	"nino": [
+		{
+			"quem": "Nino",
+			"texto": "Ufa! Aqui é pique! No pique não vale pegar!"
+		}
+	],
+	"luna": [
+		{
+			"quem": "Luna",
+			"texto": "Quer entrar na roda? Tem que dar a mão e não pode soltar, nem se ficar tonto!"
+		}
+	],
+	"tito": [
+		{
+			"quem": "Tito",
+			"texto": "A gente gira até ficar tonto. Depois senta. Depois gira de novo. É a melhor brincadeira do mundo."
+		}
+	],
+	"mel": [
+		{
+			"quem": "Mel",
+			"texto": "A moça do véu já brincou de roda com a gente, sabia? Ela gira mais rápido que todo mundo e ri alto."
+		}
+	],
+	"juca": [
+		{
+			"quem": "Juca",
+			"texto": "Tô tonto... o céu tá rodando... ou é a vila?"
+		}
+	],
+	"zeca": [
+		{
+			"quem": "Zeca",
+			"texto": "Passa a bola! ...Ah, é o Zaion. A bola é de meia, mas quica, viu?"
+		}
+	],
+	"pipa": [
+		{
+			"quem": "Pipa",
+			"texto": "O Pulga sempre rouba a bola. Ele acha que é do time."
+		}
+	],
+	"biel": [
+		{
+			"quem": "Biel",
+			"texto": "Quando a bola cai na lama a gente lava na tina da Neide. Ela briga... mas depois ri."
+		}
+	],
+	"final_memoria_ajudou_sopa": [
+		{
+			"quem": "{princesa}",
+			"texto": "Você serviu sopa no Beco? A Irmã Clara me ensinou a ler, escondida no porão da capela."
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Um dia aquela fila vai acabar. Eu prometo."
+		}
+	],
+	"final_memoria_ajudou_colheita": [
+		{
+			"quem": "{princesa}",
+			"texto": "Tem trigo no seu cabelo."
+		},
+		{
+			"quem": "{princesa}",
+			"texto": "Não, deixa. Fica bonito em você."
+		}
+	]
+}

@@ -1,0 +1,10 @@
+# Cache do Godot (é recriado sozinho ao abrir o projeto)
+.godot/
+
+# Builds exportados
+export/
+
+# Lixo do sistema
+.DS_Store
+Thumbs.db
+desktop.ini

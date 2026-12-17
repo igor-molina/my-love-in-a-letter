@@ -1,0 +1,753 @@
+{
+	"_leia_me": "Posições são [x, y, z]. y = altura do chão: 0 na Vila Baixa, 2 na Cidade do Mercado, 4 na Cidade Alta/Castelo. O castelo fica no z negativo (norte). Dentro do palácio: térreo em y 4, andar de cima em y 9. Veja docs/COMO_CRIAR.md. A Vila Baixa vai de x -73 (Campos, a fazenda) a x 55 (Beco da Maré). NPCs aceitam 'rotina', 'gesto', 'segurar' e 'sentado'; há também 'brincadeiras' (crianças) e 'animais'.",
+	"jogador_inicio": [0, 0, 42],
+	"npcs": [
+		{
+			"id": "princesa_capuz",
+			"nome": "Moça do véu",
+			"tipo": "princesa_capuz",
+			"posicao": [2.5, 0, 30.5],
+			"dialogo": "encontro_princesa"
+		},
+		{
+			"id": "dona_ana",
+			"nome": "Dona Ana",
+			"tipo": "idosa",
+			"posicao": [-7, 0, 37],
+			"dialogo": "dona_ana",
+			"plateia": [-3.6, 0, 35.6]
+		},
+		{
+			"id": "pedrinho",
+			"nome": "Pedrinho",
+			"tipo": "crianca",
+			"posicao": [9, 0, 33],
+			"dialogo": "pedrinho",
+			"plateia": [4.4, 0, 35.8]
+		},
+		{
+			"id": "mercador",
+			"nome": "Mercador Bento",
+			"tipo": "mercador",
+			"posicao": [-9.5, 2, 7],
+			"dialogo": "mercador"
+		},
+		{
+			"id": "jardineiro",
+			"nome": "Jardineiro Teo",
+			"tipo": "jardineiro",
+			"posicao": [-24, 4, -15],
+			"dialogo": "jardineiro"
+		},
+		{
+			"id": "seu_tonho",
+			"nome": "Seu Tonho",
+			"tipo": "velho",
+			"posicao": [-6, 0, 42],
+			"rotacao": 160,
+			"dialogo": "seu_tonho",
+			"plateia": [-3.0, 0, 38.8]
+		},
+		{
+			"id": "lia",
+			"nome": "Lia",
+			"tipo": "menina",
+			"posicao": [6, 0, 46],
+			"rotacao": 200,
+			"dialogo": "lia",
+			"plateia": [3.4, 0, 39.2]
+		},
+		{
+			"id": "ze_pescador",
+			"nome": "Zé Pescador",
+			"tipo": "pescador",
+			"posicao": [19.5, 0, 27.5],
+			"rotacao": 250,
+			"dialogo": "ze_pescador",
+			"plateia": [4.6, 0, 33.2]
+		},
+		{
+			"id": "rosa",
+			"nome": "Rosa",
+			"tipo": "lavadeira",
+			"posicao": [-3.5, 0, 25],
+			"rotacao": 120,
+			"dialogo": "rosa",
+			"plateia": [-4.2, 0, 33.0]
+		},
+		{
+			"id": "princesa",
+			"nome": "{princesa}",
+			"tipo": "princesa_sem_veu",
+			"posicao": [0, 9, -49.4],
+			"dialogo": "final_chegada",
+			"oculto_no_inicio": true
+		},
+		{
+			"id": "bento",
+			"nome": "Seu Bento",
+			"tipo": "lavrador",
+			"posicao": [-49.2, 0, 38.2],
+			"dialogo": "bento",
+			"segurar": "enxada",
+			"rotina": [
+				{
+					"ir": [-49.2, 0, 38.3],
+					"fazer": "capinar",
+					"segundos": 9,
+					"olhar": [-49.2, 0, 41]
+				},
+				{
+					"ir": [-46.0, 0, 38.3],
+					"fazer": "capinar",
+					"segundos": 9,
+					"olhar": [-46, 0, 41]
+				},
+				{
+					"ir": [-43.6, 0, 40.8],
+					"fazer": "capinar",
+					"segundos": 8,
+					"olhar": [-46, 0, 41]
+				}
+			]
+		},
+		{
+			"id": "joana",
+			"nome": "Joana",
+			"tipo": "lavradora",
+			"posicao": [-55, 0, 28.6],
+			"dialogo": "joana",
+			"segurar": "cesto",
+			"rotina": [
+				{
+					"ir": [-55, 0, 28.6],
+					"fazer": "colher",
+					"segundos": 8,
+					"olhar": [-55, 0, 26]
+				},
+				{
+					"ir": [-49, 0, 28.7],
+					"fazer": "colher",
+					"segundos": 8,
+					"olhar": [-49, 0, 26]
+				},
+				{
+					"ir": [-58, 0, 34],
+					"fazer": "",
+					"segundos": 0.1
+				},
+				{
+					"ir": [-65.6, 0, 36.6],
+					"fazer": "",
+					"segundos": 3,
+					"olhar": [-69, 0, 37.5]
+				},
+				{
+					"ir": [-58, 0, 33.6],
+					"fazer": "",
+					"segundos": 0.1
+				}
+			]
+		},
+		{
+			"id": "quirino",
+			"nome": "Seu Quirino",
+			"tipo": "moleiro",
+			"posicao": [-36.4, 0, 23.2],
+			"dialogo": "quirino",
+			"rotina": [
+				{
+					"ir": [-36.4, 0, 23.2],
+					"segurar": "",
+					"fazer": "",
+					"segundos": 3,
+					"olhar": [-37.5, 0, 20.5]
+				},
+				{
+					"segurar": "saco",
+					"andando": "carregar",
+					"ir": [-34.4, 0, 24.0],
+					"fazer": "carregar",
+					"segundos": 0.1
+				},
+				{
+					"ir": [-33.4, 0, 28.4],
+					"fazer": "carregar",
+					"segundos": 2.5,
+					"olhar": [-34.5, 0, 29.6]
+				},
+				{
+					"ir": [-34.4, 0, 24.0],
+					"segurar": "",
+					"fazer": "",
+					"segundos": 0.1
+				}
+			]
+		},
+		{
+			"id": "tiao",
+			"nome": "Tião",
+			"tipo": "pastor",
+			"posicao": [-66, 0, 29],
+			"dialogo": "tiao",
+			"rotina": [
+				{
+					"ir": [-66, 0, 29.2],
+					"fazer": "",
+					"segundos": 5,
+					"olhar": [-67, 0, 23]
+				},
+				{
+					"ir": [-70.4, 0, 24],
+					"fazer": "",
+					"segundos": 4
+				},
+				{
+					"ir": [-64.2, 0, 18.6],
+					"fazer": "",
+					"segundos": 5,
+					"olhar": [-67, 0, 23]
+				},
+				{
+					"ir": [-63.0, 0, 25.0],
+					"fazer": "maos_atras",
+					"segundos": 6,
+					"olhar": [-67, 0, 23]
+				}
+			]
+		},
+		{
+			"id": "firmina",
+			"nome": "Dona Firmina",
+			"tipo": "idosa",
+			"posicao": [-61.5, 0, 41],
+			"dialogo": "firmina",
+			"rotina": [
+				{
+					"ir": [-61.5, 0, 41.0],
+					"fazer": "jogar_milho",
+					"segundos": 10,
+					"olhar": [-61.9, 0, 43]
+				},
+				{
+					"ir": [-60.3, 0, 43.8],
+					"fazer": "jogar_milho",
+					"segundos": 10,
+					"olhar": [-62, 0, 42]
+				}
+			]
+		},
+		{
+			"id": "galdino",
+			"nome": "Seu Galdino",
+			"tipo": "carpinteiro",
+			"posicao": [-8.0, 0, 48.2],
+			"rotacao": 0,
+			"dialogo": "galdino",
+			"segurar": "martelo",
+			"gesto": "martelar"
+		},
+		{
+			"id": "damiao",
+			"nome": "Damião",
+			"tipo": "estivador",
+			"posicao": [7.6, 0, 45.4],
+			"dialogo": "damiao",
+			"rotina": [
+				{
+					"ir": [10.0, 0.4, 53.0],
+					"segurar": "",
+					"fazer": "",
+					"segundos": 2.5,
+					"olhar": [10, 0.4, 58]
+				},
+				{
+					"segurar": "caixote",
+					"andando": "carregar",
+					"ir": [7.6, 0, 45.4],
+					"fazer": "carregar",
+					"segundos": 1.5,
+					"olhar": [4, 0, 47.5]
+				}
+			]
+		},
+		{
+			"id": "irma_clara",
+			"nome": "Irmã Clara",
+			"tipo": "irma",
+			"posicao": [45.5, 0, 33.5],
+			"rotacao": 180,
+			"dialogo": "irma_clara",
+			"segurar": "concha",
+			"gesto": "mexer_panela"
+		},
+		{
+			"id": "lauro",
+			"nome": "Seu Lauro",
+			"tipo": "mendigo",
+			"posicao": [43.8, 0, 32.5],
+			"rotacao": 90,
+			"dialogo": "lauro",
+			"segurar": "tigela",
+			"gesto": "pedir"
+		},
+		{
+			"id": "cida",
+			"nome": "Dona Cida",
+			"tipo": "mendiga",
+			"posicao": [42.8, 0, 32.75],
+			"rotacao": 85,
+			"dialogo": "cida",
+			"gesto": "maos_juntas"
+		},
+		{
+			"id": "tonico",
+			"nome": "Tonico",
+			"tipo": "menino_pobre",
+			"posicao": [41.9, 0, 32.35],
+			"rotacao": 95,
+			"dialogo": "tonico",
+			"segurar": "tigela",
+			"gesto": "pedir"
+		},
+		{
+			"id": "abel",
+			"nome": "Seu Abel",
+			"tipo": "velho",
+			"posicao": [40.8, 0, 32.6],
+			"rotacao": 90,
+			"dialogo": "abel",
+			"gesto": "maos_atras"
+		},
+		{
+			"id": "jonas",
+			"nome": "Jonas",
+			"tipo": "menino_pobre",
+			"posicao": [38.0, 0, 18.7],
+			"rotacao": 0,
+			"dialogo": "jonas",
+			"sentado": true,
+			"assento": 0.15,
+			"gesto": "pedir"
+		},
+		{
+			"id": "benedita",
+			"nome": "Vó Benedita",
+			"tipo": "mendiga",
+			"posicao": [53.4, 0, 28.9],
+			"rotacao": -90,
+			"dialogo": "benedita",
+			"sentado": true,
+			"assento": 0.15,
+			"gesto": "maos_juntas"
+		},
+		{
+			"id": "marta",
+			"nome": "Marta",
+			"tipo": "mae",
+			"posicao": [47.2, 0, 35.0],
+			"rotacao": 200,
+			"dialogo": "marta",
+			"segurar": "bebe",
+			"gesto": "ninar"
+		},
+		{
+			"id": "firmo",
+			"nome": "Seu Firmo",
+			"tipo": "mendigo",
+			"posicao": [47.0, 0, 39.2],
+			"rotacao": 84,
+			"dialogo": "firmo",
+			"sentado": true,
+			"assento": 0.15,
+			"gesto": "maos_juntas"
+		},
+		{
+			"id": "neide",
+			"nome": "Neide",
+			"tipo": "lavadeira",
+			"posicao": [43.4, 0, 39.6],
+			"rotacao": 180,
+			"dialogo": "neide",
+			"gesto": "lavar"
+		}
+	],
+	"brincadeiras": [
+		{
+			"tipo": "pega_pega",
+			"centro": [-19.5, 0, 23.5],
+			"raio": 3.0,
+			"criancas": [
+				{
+					"id": "duda",
+					"nome": "Duda",
+					"tipo": "menina_b",
+					"dialogo": "duda"
+				},
+				{
+					"id": "caio",
+					"nome": "Caio",
+					"tipo": "menino",
+					"dialogo": "caio"
+				},
+				{
+					"id": "bia",
+					"nome": "Bia",
+					"tipo": "menina",
+					"dialogo": "bia"
+				},
+				{
+					"id": "nino",
+					"nome": "Nino",
+					"tipo": "menino_b",
+					"dialogo": "nino"
+				}
+			]
+		},
+		{
+			"tipo": "ciranda",
+			"centro": [8.5, 0, 26.6],
+			"raio": 0.8,
+			"criancas": [
+				{
+					"id": "luna",
+					"nome": "Luna",
+					"tipo": "menina",
+					"dialogo": "luna"
+				},
+				{
+					"id": "tito",
+					"nome": "Tito",
+					"tipo": "menino_b",
+					"dialogo": "tito"
+				},
+				{
+					"id": "mel",
+					"nome": "Mel",
+					"tipo": "menina_b",
+					"dialogo": "mel"
+				},
+				{
+					"id": "juca",
+					"nome": "Juca",
+					"tipo": "crianca",
+					"dialogo": "juca"
+				}
+			]
+		},
+		{
+			"tipo": "bola",
+			"centro": [45.0, 0, 22.5],
+			"raio": 3.0,
+			"cachorro": true,
+			"criancas": [
+				{
+					"id": "zeca",
+					"nome": "Zeca",
+					"tipo": "menino_pobre",
+					"dialogo": "zeca"
+				},
+				{
+					"id": "pipa",
+					"nome": "Pipa",
+					"tipo": "menina_pobre",
+					"dialogo": "pipa"
+				},
+				{
+					"id": "biel",
+					"nome": "Biel",
+					"tipo": "menino_pobre",
+					"dialogo": "biel"
+				}
+			]
+		}
+	],
+	"animais": [
+		{
+			"tipo": "vaca",
+			"posicao": [-67, 0, 23],
+			"raio": 3.5,
+			"quantos": 3
+		},
+		{
+			"tipo": "ovelha",
+			"posicao": [-66.5, 0, 22.5],
+			"raio": 4.0,
+			"quantos": 5
+		},
+		{
+			"tipo": "cachorro",
+			"posicao": [-66, 0, 27],
+			"raio": 4.0,
+			"seguir": "tiao"
+		},
+		{
+			"tipo": "galinha",
+			"posicao": [-61.9, 0, 41.5],
+			"raio": 1.8,
+			"quantos": 7
+		},
+		{
+			"tipo": "porco",
+			"posicao": [-69.5, 0, 45.6],
+			"raio": 1.4,
+			"quantos": 3
+		},
+		{
+			"tipo": "gato",
+			"posicao": [-65.6, 0, 37.0],
+			"raio": 1.5
+		},
+		{
+			"tipo": "galinha",
+			"posicao": [-8.5, 0, 39.5],
+			"raio": 2.5,
+			"quantos": 3
+		},
+		{
+			"tipo": "cachorro",
+			"posicao": [4.5, 0, 40.5],
+			"raio": 4.0
+		},
+		{
+			"tipo": "gato",
+			"posicao": [-11.5, 0, 31.0],
+			"raio": 2.0
+		},
+		{
+			"tipo": "galinha",
+			"posicao": [47.5, 0, 37.6],
+			"raio": 2.2,
+			"quantos": 3
+		},
+		{
+			"tipo": "gato",
+			"posicao": [39.6, 0, 30.4],
+			"raio": 2.0
+		},
+		{
+			"tipo": "gato",
+			"posicao": [50.6, 0, 42.6],
+			"raio": 1.6
+		}
+	],
+	"guardas": [
+		{
+			"nome": "Guarda da praça",
+			"espera": 1.5,
+			"pontos": [
+				[-7, 2, 9.5],
+				[7, 2, 9.5],
+				[7, 2, -0.5],
+				[-7, 2, -0.5]
+			]
+		},
+		{
+			"nome": "Guarda do oeste",
+			"espera": 2.5,
+			"pontos": [
+				[-24, 2, 9],
+				[-24, 2, -7],
+				[-14, 2, -7]
+			]
+		},
+		{
+			"nome": "Guarda do leste",
+			"espera": 2.0,
+			"pontos": [
+				[13, 2, -5],
+				[23, 2, -5],
+				[23, 2, 8],
+				[13, 2, 8]
+			]
+		},
+		{
+			"nome": "Sentinela da subida",
+			"espera": 3.5,
+			"pontos": [
+				[-3.5, 2, -2.5],
+				[3.5, 2, -2.5]
+			]
+		},
+		{
+			"nome": "Guarda da rua nobre",
+			"espera": 2.0,
+			"pontos": [
+				[0, 4, -15],
+				[0, 4, -27]
+			]
+		},
+		{
+			"nome": "Guarda do portão",
+			"espera": 4.0,
+			"pontos": [
+				[-1.5, 4, -28.5],
+				[1.5, 4, -28.5]
+			]
+		},
+		{
+			"nome": "Guarda do jardim",
+			"espera": 2.5,
+			"pontos": [
+				[-19, 4, -17],
+				[-19, 4, -26],
+				[-15, 4, -26]
+			]
+		},
+		{
+			"nome": "Guarda do pátio oeste",
+			"espera": 2.0,
+			"pontos": [
+				[-18, 4, -33],
+				[-5, 4, -33],
+				[-5, 4, -41]
+			]
+		},
+		{
+			"nome": "Guarda do pátio leste",
+			"espera": 2.0,
+			"pontos": [
+				[18, 4, -33],
+				[6, 4, -41],
+				[16, 4, -44]
+			]
+		},
+		{
+			"nome": "Guarda da barricada",
+			"espera": 3.0,
+			"pontos": [
+				[-2.5, 2, 10.8],
+				[2.5, 2, 10.8]
+			]
+		},
+		{
+			"nome": "Guarda da rampa leste",
+			"espera": 3.0,
+			"pontos": [
+				[27, 2, 8],
+				[27, 2, -6]
+			]
+		},
+		{
+			"nome": "Guarda da cozinha",
+			"espera": 2.5,
+			"pontos": [
+				[24, 4, -50],
+				[15.5, 4, -50.5]
+			]
+		},
+		{
+			"nome": "Guarda do salão",
+			"espera": 2.0,
+			"pontos": [
+				[-8, 4, -45.6],
+				[2.5, 4, -45.6],
+				[2.5, 4, -49.8]
+			]
+		},
+		{
+			"nome": "Guarda da torre",
+			"espera": 2.5,
+			"pontos": [
+				[-7, 9, -45.6],
+				[7, 9, -45.6]
+			]
+		}
+	],
+	"arbustos": [
+		[15, 0, 24],
+		[18, 0, 30],
+		[22, 0, 25],
+		[-17, 0, 20],
+		[-21, 2, 11],
+		[-19, 2, 3],
+		[-26, 2, -1],
+		[-17, 2, -9],
+		[-28, 2, 7],
+		[16, 2, 3],
+		[21, 2, -1],
+		[11, 2, -3],
+		[5, 2, 12],
+		[-21, 4, -14],
+		[-24, 4, -19],
+		[-22, 4, -24],
+		[-17, 4, -28],
+		[-24, 4, -28],
+		[-20, 4, -32.5],
+		[-13, 4, -36],
+		[-9, 4, -44],
+		[-3, 4, -35],
+		[8, 4, -34],
+		[12, 4, -40],
+		[7, 4, -15],
+		[-7, 4, -22],
+		[-41.6, 0, 35.8],
+		[-56.4, 0, 35.9],
+		[-60.4, 0, 31.2],
+		[-35.2, 0, 34.2],
+		[34.8, 0, 30.4],
+		[52.2, 0, 25.6],
+		[40.2, 0, 47.0],
+		[35.0, 0, 19.0]
+	],
+	"lampioes": [
+		[-4, 0, 30],
+		[4, 0, 38],
+		[-4, 2, 11.5],
+		[4, 2, 11.5],
+		[-4, 2, -3.5],
+		[4, 2, -3.5],
+		[-15, 2, 2],
+		[15, 2, 2],
+		[-4, 4, -14],
+		[4, 4, -14],
+		[-4, 4, -28],
+		[4, 4, -28],
+		[-6, 4, -39],
+		[6, 4, -39],
+		[-13, 4, -21],
+		[-30, 0, 35.3],
+		[-45, 0, 35.4],
+		[-60, 0, 35.4],
+		[-39.6, 0, 39.5],
+		[38.6, 0, 25.9],
+		[50.2, 0, 29.4]
+	],
+	"pontos_de_controle": [
+		{
+			"posicao": [0, 2, 12.2],
+			"tamanho": [7, 3, 2.5],
+			"rotacao": 180
+		},
+		{
+			"posicao": [20, 2, 12.2],
+			"tamanho": [6, 3, 2.5],
+			"rotacao": 180
+		},
+		{
+			"posicao": [0, 4, -13.5],
+			"tamanho": [7, 3, 2.5],
+			"rotacao": 180
+		},
+		{
+			"posicao": [-20, 4, -13.5],
+			"tamanho": [6, 3, 2.5],
+			"rotacao": 180
+		},
+		{
+			"posicao": [0, 4, -32],
+			"tamanho": [5, 3, 2],
+			"rotacao": 180
+		},
+		{
+			"posicao": [-20, 4, -32],
+			"tamanho": [4, 3, 2],
+			"rotacao": 180
+		},
+		{
+			"posicao": [8.4, 4, -49.5],
+			"tamanho": [2.0, 3, 2.4],
+			"rotacao": 270
+		}
+	]
+}

@@ -1,0 +1,5 @@
+{
+	"_leia_me": "Personagens feitos no VRoid Studio. Exporte como .vrm, coloque o arquivo na pasta personagens/ e escreva aqui: \"tipo\": \"arquivo.vrm\". Tipos: jogador, princesa, princesa_capuz, guarda, idosa, crianca, mercador, jardineiro (ou um tipo novo criado no mapa.json). Enquanto o arquivo não existir, o jogo usa o boneco simples.",
+	"princesa": "aurora.vrm",
+	"princesa_capuz": "aurora.vrm"
+}

@@ -1,0 +1,31 @@
+{
+	"_leia_me": "Momentos-chave do dia. O jogo mistura suavemente as cores entre um momento e o próximo. Cores em hexadecimal (#RRGGBB). 'noite' (0 a 1) acende janelas e lampiões. 'nevoa_volumetrica' = névoa onde aparecem os raios de sol (0.005 leve, 0.03 densa).",
+
+	"lua": {
+		"_leia_me": "direcao = de onde vem a lua [x, y, z] (z positivo = sul, sobre o mar; y = altura). tamanho 1 = lua grande de anime. reflexo_na_agua = força do caminho de luz no mar.",
+		"direcao": [-0.35, 0.3, 1.0],
+		"tamanho": 1.0,
+		"reflexo_na_agua": 1.0
+	},
+
+	"estrelas": {
+		"_leia_me": "via_lactea = força da faixa de estrelas. estrelas_cadentes = chance (0 desliga, 2 = o dobro). intervalos em segundos.",
+		"via_lactea": 1.0,
+		"estrelas_cadentes": 1.0,
+		"intervalo_cadentes": 6.0,
+		"intervalo_cometa": 50.0
+	},
+
+	"momentos": [
+		{ "hora": 0.0,  "topo": "#030620", "horizonte": "#16247a", "sol": "#ffffff", "energia_sol": 0.0, "energia_lua": 0.8,  "ambiente": "#3048b0", "energia_ambiente": 0.5,  "neblina": "#14206a", "estrelas": 1.0, "noite": 1.0, "brilho_montanhas": 1.0, "nevoa_volumetrica": 0.012 },
+		{ "hora": 4.5,  "topo": "#060a2a", "horizonte": "#242670", "sol": "#ffffff", "energia_sol": 0.0, "energia_lua": 0.7,  "ambiente": "#3a4390", "energia_ambiente": 0.45, "neblina": "#20286a", "estrelas": 0.9, "noite": 1.0, "brilho_montanhas": 0.8, "nevoa_volumetrica": 0.014 },
+		{ "hora": 5.8,  "topo": "#2a3a90", "horizonte": "#ff9a7a", "sol": "#ff9a6a", "energia_sol": 0.7, "energia_lua": 0.1,  "ambiente": "#7a6aa8", "energia_ambiente": 0.5,  "neblina": "#c08098", "estrelas": 0.5, "noite": 0.6, "brilho_montanhas": 0.5, "nevoa_volumetrica": 0.011 },
+		{ "hora": 7.0,  "topo": "#3f86e8", "horizonte": "#ffd8a8", "sol": "#ffd6a0", "energia_sol": 1.4, "energia_lua": 0.0,  "ambiente": "#9ab0e0", "energia_ambiente": 0.55, "neblina": "#f0d0b0", "estrelas": 0.0, "noite": 0.0, "brilho_montanhas": 0.0, "nevoa_volumetrica": 0.008 },
+		{ "hora": 10.0, "topo": "#2a7ef0", "horizonte": "#a8dcff", "sol": "#fff6e4", "energia_sol": 1.8, "energia_lua": 0.0,  "ambiente": "#9cc0f0", "energia_ambiente": 0.6,  "neblina": "#b8dcf8", "estrelas": 0.0, "noite": 0.0, "brilho_montanhas": 0.0, "nevoa_volumetrica": 0.006 },
+		{ "hora": 15.0, "topo": "#2a7ae8", "horizonte": "#b4deff", "sol": "#fff0d4", "energia_sol": 1.75, "energia_lua": 0.0, "ambiente": "#a0bce8", "energia_ambiente": 0.6,  "neblina": "#c0dcf4", "estrelas": 0.0, "noite": 0.0, "brilho_montanhas": 0.0, "nevoa_volumetrica": 0.007 },
+		{ "hora": 17.0, "topo": "#3a68d0", "horizonte": "#ffc878", "sol": "#ffbe6a", "energia_sol": 1.7, "energia_lua": 0.0,  "ambiente": "#a890c0", "energia_ambiente": 0.5,  "neblina": "#f0b880", "estrelas": 0.0, "noite": 0.0, "brilho_montanhas": 0.2, "nevoa_volumetrica": 0.007 },
+		{ "hora": 18.2, "topo": "#2a3394", "horizonte": "#ff6a38", "sol": "#ff7a3a", "energia_sol": 1.5, "energia_lua": 0.0,  "ambiente": "#8a62a8", "energia_ambiente": 0.45, "neblina": "#e0706a", "estrelas": 0.3, "noite": 0.35, "brilho_montanhas": 0.8, "nevoa_volumetrica": 0.010 },
+		{ "hora": 19.0, "topo": "#191c78", "horizonte": "#c0408a", "sol": "#ff5a6a", "energia_sol": 0.4, "energia_lua": 0.4,  "ambiente": "#5a40a0", "energia_ambiente": 0.45, "neblina": "#70358a", "estrelas": 0.85, "noite": 0.8, "brilho_montanhas": 1.1, "nevoa_volumetrica": 0.010 },
+		{ "hora": 20.0, "topo": "#050930", "horizonte": "#1c2c98", "sol": "#ffffff", "energia_sol": 0.0, "energia_lua": 0.8,  "ambiente": "#3a4cc0", "energia_ambiente": 0.5,  "neblina": "#1a2890", "estrelas": 1.0, "noite": 1.0, "brilho_montanhas": 1.2, "nevoa_volumetrica": 0.013 }
+	]
+}
